@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>꽃인 줄 개인정보처리방침</title>
+<style>
+body{margin:0;background:#FAF7F2;color:#26332A;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.7}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:18px;margin:32px 0 8px}
+p,li{font-size:15px}
+.muted{color:#5E6B5B;font-size:14px}
+a{color:#B5122B}
+</style>
+</head>
+<body>
+<main>
+<h1>꽃인 줄 개인정보처리방침</h1>
+<p class="muted">시행일: 2026년 12월 2일</p>
+
+<p>'꽃인 줄'(이하 "앱")은 회원가입이나 로그인 없이 쓰는 꽃 추천 앱이에요. 앱을 만든 개인 개발자(이하 "개발자")는 이용자를 식별할 수 있는 개인정보를 수집하거나 따로 서버에 저장하지 않아요. 이 문서는 앱이 어떤 정보를 어디로 보내는지 설명해요.</p>
+
+<h2>1. 추천을 만들 때 보내는 정보</h2>
+<p>추천 버튼을 누르면 아래 내용이 Google의 Gemini API(Firebase AI Logic을 통해)로 보내져요.</p>
+<ul>
+<li>고른 칩(감정, 색, 대상, 상황)과 선물할 달</li>
+<li>'직접 입력'에 적은 짧은 글(최대 20자)</li>
+</ul>
+<p>개발자는 무료 사용량으로 Gemini API를 쓰고 있어요. Google 약관에 따라 무료 사용량으로 보낸 입력과 응답은 Google의 제품 개선에 쓰일 수 있고, Google 검토자가 읽을 수 있어요. 그래서 <strong>직접 입력 칸에 이름, 연락처 같은 개인정보를 적지 마세요.</strong> 자세한 내용은 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 추가 약관</a>과 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고하세요.</p>
+
+<h2>2. 앱 확인(Firebase App Check)</h2>
+<p>정식 앱에서 온 요청인지 확인하려고 Apple의 App Attest와 Google Firebase App Check를 써요. 이 과정에서 기기 확인 정보가 Apple과 Google로 보내지지만, 이름이나 연락처 같은 개인정보는 포함되지 않아요.</p>
+
+<h2>3. 꽃 목록과 꽃다발 그림 내려받기</h2>
+<p>앱은 꽃 목록과 꽃다발 그림을 GitHub Pages(dawn-wi.github.io)에서 내려받아요. 이때 GitHub 서버에는 일반적인 웹 접속처럼 접속 기록(IP 주소 등)이 남을 수 있어요. 자세한 내용은 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보 보호정책</a>을 참고하세요.</p>
+
+<h2>4. 기기에만 저장되는 정보</h2>
+<p>추천 기록과 저장한 이미지 카드는 이용자의 기기에만 저장되고 개발자에게 보내지지 않아요. 기록은 앱의 '기록' 화면에서 언제든 지울 수 있고, 앱을 지우면 함께 지워져요. 이미지 카드를 사진 앱에 저장할 때는 사진 추가 권한을 요청해요.</p>
+
+<h2>5. 수집하지 않는 정보</h2>
+<p>앱은 광고, 사용자 추적, 위치 정보, 연락처, 분석 도구를 쓰지 않아요.</p>
+
+<h2>6. 이용 연령</h2>
+<p>앱이 쓰는 Gemini API 약관에 따라 만 18세 이상만 이용할 수 있어요.</p>
+
+<h2>7. 문의</h2>
+<p>개인정보에 관한 문의는 <a href="mailto:wi08250102@gmail.com">wi08250102@gmail.com</a>으로 보내 주세요.</p>
+
+<h2>8. 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 알려요.</p>
+</main>
+</body>
+</html>
