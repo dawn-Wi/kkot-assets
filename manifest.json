@@ -1,5 +1,5 @@
 {
- "catalogVersion": 2,
+ "catalogVersion": 3,
  "catalog": "flowers.json",
  "assets": {
   "bouquet_armeria_pink_c1": "bouquets/armeria_pink_c1.jpg",
@@ -118,7 +118,49 @@
   "bouquet_tulip_red_c3": "bouquets/tulip_red_c3.jpg",
   "bouquet_violet_purple_c1": "bouquets/violet_purple_c1.jpg",
   "bouquet_violet_purple_c2": "bouquets/violet_purple_c2.jpg",
-  "bouquet_violet_purple_c3": "bouquets/violet_purple_c3.jpg"
+  "bouquet_violet_purple_c3": "bouquets/violet_purple_c3.jpg",
+  "bouquet_calla_pink_c1": "bouquets/calla_pink_c1.jpg",
+  "bouquet_calla_pink_c2": "bouquets/calla_pink_c2.jpg",
+  "bouquet_calla_pink_c3": "bouquets/calla_pink_c3.jpg",
+  "bouquet_chrysanthemum_pink_c1": "bouquets/chrysanthemum_pink_c1.jpg",
+  "bouquet_chrysanthemum_pink_c2": "bouquets/chrysanthemum_pink_c2.jpg",
+  "bouquet_chrysanthemum_pink_c3": "bouquets/chrysanthemum_pink_c3.jpg",
+  "bouquet_chrysanthemum_yellow_c1": "bouquets/chrysanthemum_yellow_c1.jpg",
+  "bouquet_chrysanthemum_yellow_c2": "bouquets/chrysanthemum_yellow_c2.jpg",
+  "bouquet_chrysanthemum_yellow_c3": "bouquets/chrysanthemum_yellow_c3.jpg",
+  "bouquet_delphinium_blue_c1": "bouquets/delphinium_blue_c1.jpg",
+  "bouquet_delphinium_blue_c2": "bouquets/delphinium_blue_c2.jpg",
+  "bouquet_delphinium_blue_c3": "bouquets/delphinium_blue_c3.jpg",
+  "bouquet_freesia_white_c1": "bouquets/freesia_white_c1.jpg",
+  "bouquet_freesia_white_c2": "bouquets/freesia_white_c2.jpg",
+  "bouquet_freesia_white_c3": "bouquets/freesia_white_c3.jpg",
+  "bouquet_gerbera_orange_c1": "bouquets/gerbera_orange_c1.jpg",
+  "bouquet_gerbera_orange_c2": "bouquets/gerbera_orange_c2.jpg",
+  "bouquet_gerbera_orange_c3": "bouquets/gerbera_orange_c3.jpg",
+  "bouquet_gerbera_pink_c1": "bouquets/gerbera_pink_c1.jpg",
+  "bouquet_gerbera_pink_c2": "bouquets/gerbera_pink_c2.jpg",
+  "bouquet_gerbera_pink_c3": "bouquets/gerbera_pink_c3.jpg",
+  "bouquet_gerbera_yellow_c1": "bouquets/gerbera_yellow_c1.jpg",
+  "bouquet_gerbera_yellow_c2": "bouquets/gerbera_yellow_c2.jpg",
+  "bouquet_gerbera_yellow_c3": "bouquets/gerbera_yellow_c3.jpg",
+  "bouquet_lisianthus_pink_c1": "bouquets/lisianthus_pink_c1.jpg",
+  "bouquet_lisianthus_pink_c2": "bouquets/lisianthus_pink_c2.jpg",
+  "bouquet_lisianthus_pink_c3": "bouquets/lisianthus_pink_c3.jpg",
+  "bouquet_lisianthus_white_c1": "bouquets/lisianthus_white_c1.jpg",
+  "bouquet_lisianthus_white_c2": "bouquets/lisianthus_white_c2.jpg",
+  "bouquet_lisianthus_white_c3": "bouquets/lisianthus_white_c3.jpg",
+  "bouquet_ranunculus_pink_c1": "bouquets/ranunculus_pink_c1.jpg",
+  "bouquet_ranunculus_pink_c2": "bouquets/ranunculus_pink_c2.jpg",
+  "bouquet_ranunculus_pink_c3": "bouquets/ranunculus_pink_c3.jpg",
+  "bouquet_ranunculus_white_c1": "bouquets/ranunculus_white_c1.jpg",
+  "bouquet_ranunculus_white_c2": "bouquets/ranunculus_white_c2.jpg",
+  "bouquet_ranunculus_white_c3": "bouquets/ranunculus_white_c3.jpg",
+  "bouquet_stock_pink_c1": "bouquets/stock_pink_c1.jpg",
+  "bouquet_stock_pink_c2": "bouquets/stock_pink_c2.jpg",
+  "bouquet_stock_pink_c3": "bouquets/stock_pink_c3.jpg",
+  "bouquet_stock_white_c1": "bouquets/stock_white_c1.jpg",
+  "bouquet_stock_white_c2": "bouquets/stock_white_c2.jpg",
+  "bouquet_stock_white_c3": "bouquets/stock_white_c3.jpg"
  },
  "bouquets": {
   "armeria_pink": [
@@ -1139,6 +1181,371 @@
     "label": "보라·노랑 대비",
     "with": [
      "노란 스프레이 장미",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "calla_pink": [
+   {
+    "asset": "bouquet_calla_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_calla_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_calla_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "chrysanthemum_pink": [
+   {
+    "asset": "bouquet_chrysanthemum_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_chrysanthemum_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "연보라 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_chrysanthemum_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "chrysanthemum_yellow": [
+   {
+    "asset": "bouquet_chrysanthemum_yellow_c1",
+    "label": "노랑·화이트",
+    "with": [
+     "흰 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_chrysanthemum_yellow_c2",
+    "label": "노랑·주황 비타민",
+    "with": [
+     "주황 라넌큘러스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_chrysanthemum_yellow_c3",
+    "label": "노랑·블루 대비",
+    "with": [
+     "수레국화",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "delphinium_blue": [
+   {
+    "asset": "bouquet_delphinium_blue_c1",
+    "label": "블루·화이트",
+    "with": [
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_delphinium_blue_c2",
+    "label": "블루·보라",
+    "with": [
+     "보라 스타티스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_delphinium_blue_c3",
+    "label": "블루·노랑 대비",
+    "with": [
+     "노란 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "freesia_white": [
+   {
+    "asset": "bouquet_freesia_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 소국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_freesia_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_freesia_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "라벤더",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "gerbera_orange": [
+   {
+    "asset": "bouquet_gerbera_orange_c1",
+    "label": "주황·피치 톤온톤",
+    "with": [
+     "피치 라넌큘러스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_gerbera_orange_c2",
+    "label": "주황·노랑 비타민",
+    "with": [
+     "노란 튤립",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_gerbera_orange_c3",
+    "label": "주황·블루 대비",
+    "with": [
+     "수레국화",
+     "흰 스프레이 장미",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "gerbera_pink": [
+   {
+    "asset": "bouquet_gerbera_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_gerbera_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_gerbera_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "gerbera_yellow": [
+   {
+    "asset": "bouquet_gerbera_yellow_c1",
+    "label": "노랑·화이트",
+    "with": [
+     "흰 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_gerbera_yellow_c2",
+    "label": "노랑·주황 비타민",
+    "with": [
+     "주황 라넌큘러스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_gerbera_yellow_c3",
+    "label": "노랑·블루 대비",
+    "with": [
+     "수레국화",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "lisianthus_pink": [
+   {
+    "asset": "bouquet_lisianthus_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_lisianthus_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "라벤더",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_lisianthus_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "lisianthus_white": [
+   {
+    "asset": "bouquet_lisianthus_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 수국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_lisianthus_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_lisianthus_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "라벤더",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "ranunculus_pink": [
+   {
+    "asset": "bouquet_ranunculus_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_ranunculus_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "연보라 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_ranunculus_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "ranunculus_white": [
+   {
+    "asset": "bouquet_ranunculus_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 수국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_ranunculus_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_ranunculus_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "라벤더",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "stock_pink": [
+   {
+    "asset": "bouquet_stock_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_stock_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_stock_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "stock_white": [
+   {
+    "asset": "bouquet_stock_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 수국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_stock_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_stock_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "연보라 리시안셔스",
      "유칼립투스"
     ]
    }

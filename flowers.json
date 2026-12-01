@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "emotions": [
     {
       "id": "love",
@@ -175,6 +175,18 @@
       "title": "품목·품종별 출하시기 (양재동 화훼공판장 2023~2025년 판매물량)",
       "publisher": "한국농수산식품유통공사(aT) 화훼유통정보",
       "url": "https://flower.at.or.kr/haa05/haa05.do"
+    },
+    {
+      "id": "kowiki_gerbera",
+      "title": "거베라 - 위키백과",
+      "publisher": "위키백과",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B1%B0%EB%B2%A0%EB%9D%BC"
+    },
+    {
+      "id": "newstomato_2023_06",
+      "title": "농진청 개발 국화 '백강', 베트남과 3억원 수출 계약 (2023년 6월 기사, 농촌진흥청 발표 인용)",
+      "publisher": "뉴스토마토",
+      "url": "https://newstomato.com/ReadNews.aspx?no=1192389"
     },
     {
       "id": "rda_orchid",
@@ -2263,6 +2275,752 @@
         "url": "https://commons.wikimedia.org/wiki/File:20220401_152443_Galanthus_nivalis_L.jpg"
       },
       "market": null
+    },
+    {
+      "id": "gerbera_orange",
+      "flowerId": "gerbera",
+      "name": "주황 거베라",
+      "nameEn": "Orange gerbera",
+      "scientificName": "Gerbera jamesonii",
+      "color": "orange",
+      "meanings": [
+        {
+          "text": "신비, 풀 수 없는 수수께끼",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 10월 31일 거베라 항목"
+        },
+        {
+          "text": "신비",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "kowiki_gerbera"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "gerbera_orange",
+      "photoCredit": null,
+      "market": {
+        "item": "거베라",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "gerbera_pink",
+      "flowerId": "gerbera",
+      "name": "분홍 거베라",
+      "nameEn": "Pink gerbera",
+      "scientificName": "Gerbera jamesonii",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "신비, 풀 수 없는 수수께끼",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 10월 31일 거베라 항목"
+        },
+        {
+          "text": "신비",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "kowiki_gerbera"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "gerbera_pink",
+      "photoCredit": null,
+      "market": {
+        "item": "거베라",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "gerbera_yellow",
+      "flowerId": "gerbera",
+      "name": "노란 거베라",
+      "nameEn": "Yellow gerbera",
+      "scientificName": "Gerbera jamesonii",
+      "color": "yellow",
+      "meanings": [
+        {
+          "text": "신비, 풀 수 없는 수수께끼",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 10월 31일 거베라 항목"
+        },
+        {
+          "text": "신비",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "kowiki_gerbera"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "gerbera_yellow",
+      "photoCredit": null,
+      "market": {
+        "item": "거베라",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "chrysanthemum_yellow",
+      "flowerId": "chrysanthemum",
+      "name": "노란 소국",
+      "nameEn": "Yellow spray chrysanthemum",
+      "scientificName": "Chrysanthemum morifolium",
+      "color": "yellow",
+      "meanings": [
+        {
+          "text": "청결, 정조, 순결",
+          "emotions": [
+            "purity"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 9월 2일 국화 항목"
+        }
+      ],
+      "cautions": [
+        {
+          "text": "흰색 대형 국화는 우리나라에서 주로 장례용으로 쓰여요.",
+          "sourceIds": [
+            "newstomato_2023_06"
+          ]
+        }
+      ],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "chrysanthemum_yellow",
+      "photoCredit": null,
+      "market": {
+        "item": "국화",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "chrysanthemum_pink",
+      "flowerId": "chrysanthemum",
+      "name": "분홍 소국",
+      "nameEn": "Pink spray chrysanthemum",
+      "scientificName": "Chrysanthemum morifolium",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "청결, 정조, 순결",
+          "emotions": [
+            "purity"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 9월 2일 국화 항목"
+        }
+      ],
+      "cautions": [
+        {
+          "text": "흰색 대형 국화는 우리나라에서 주로 장례용으로 쓰여요.",
+          "sourceIds": [
+            "newstomato_2023_06"
+          ]
+        }
+      ],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "chrysanthemum_pink",
+      "photoCredit": null,
+      "market": {
+        "item": "국화",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "delphinium_blue",
+      "flowerId": "delphinium",
+      "name": "델피니움",
+      "nameEn": "Blue delphinium",
+      "scientificName": "Delphinium elatum",
+      "color": "blue",
+      "meanings": [
+        {
+          "text": "가벼움, 경솔, 제 마음을 헤아려 주세요.",
+          "emotions": [
+            "longing"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 7월 13일 델피니움 항목"
+        }
+      ],
+      "cautions": [
+        {
+          "text": "국립원예특작과학원 꽃말사전에는 '제 마음을 헤아려 주세요'와 함께 '가벼움, 경솔'도 기록되어 있어요.",
+          "sourceIds": [
+            "nihhs"
+          ]
+        }
+      ],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "delphinium_blue",
+      "photoCredit": null,
+      "market": {
+        "item": "델피니움",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          1,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "lisianthus_white",
+      "flowerId": "lisianthus",
+      "name": "흰 리시안셔스",
+      "nameEn": "White lisianthus",
+      "scientificName": "Eustoma grandiflorum",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "변치 않는 사랑, 우아함, 아름다움, 상냥함, 모성애와 행복",
+          "emotions": [
+            "love",
+            "forever",
+            "beauty",
+            "happiness"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "rda_2014_10"
+          ],
+          "note": "2014년 10월의 꽃 추천 보도"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "lisianthus_white",
+      "photoCredit": null,
+      "market": {
+        "item": "리시안사스",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "lisianthus_pink",
+      "flowerId": "lisianthus",
+      "name": "분홍 리시안셔스",
+      "nameEn": "Pink lisianthus",
+      "scientificName": "Eustoma grandiflorum",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "변치 않는 사랑, 우아함, 아름다움, 상냥함, 모성애와 행복",
+          "emotions": [
+            "love",
+            "forever",
+            "beauty",
+            "happiness"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "rda_2014_10"
+          ],
+          "note": "2014년 10월의 꽃 추천 보도"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "lisianthus_pink",
+      "photoCredit": null,
+      "market": {
+        "item": "리시안사스",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "ranunculus_pink",
+      "flowerId": "ranunculus",
+      "name": "분홍 라넌큘러스",
+      "nameEn": "Pink ranunculus",
+      "scientificName": "Ranunculus asiaticus",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "비난, 화사한 매력",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 4월 3일 라넌큘러스 항목"
+        },
+        {
+          "text": "당신은 매력으로 빛나요",
+          "original": "Ranunculus — You are radiant with charms.",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [
+        {
+          "text": "국립원예특작과학원 꽃말사전에는 '화사한 매력'과 함께 '비난'도 기록되어 있어요.",
+          "sourceIds": [
+            "nihhs"
+          ]
+        }
+      ],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "ranunculus_pink",
+      "photoCredit": null,
+      "market": {
+        "item": "라넌큘러스",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "ranunculus_white",
+      "flowerId": "ranunculus",
+      "name": "흰 라넌큘러스",
+      "nameEn": "White ranunculus",
+      "scientificName": "Ranunculus asiaticus",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "비난, 화사한 매력",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 4월 3일 라넌큘러스 항목"
+        },
+        {
+          "text": "당신은 매력으로 빛나요",
+          "original": "Ranunculus — You are radiant with charms.",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [
+        {
+          "text": "국립원예특작과학원 꽃말사전에는 '화사한 매력'과 함께 '비난'도 기록되어 있어요.",
+          "sourceIds": [
+            "nihhs"
+          ]
+        }
+      ],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "ranunculus_white",
+      "photoCredit": null,
+      "market": {
+        "item": "라넌큘러스",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "calla_pink",
+      "flowerId": "calla",
+      "name": "분홍 카라",
+      "nameEn": "Pink calla lily",
+      "scientificName": "Zantedeschia",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "환희, 열정",
+          "emotions": [
+            "happiness"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 11월 12일 칼라 항목"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "calla_pink",
+      "photoCredit": null,
+      "market": {
+        "item": "칼라",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "stock_white",
+      "flowerId": "stock",
+      "name": "흰 스토크",
+      "nameEn": "White stock",
+      "scientificName": "Matthiola incana",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "영원한 아름다움, 사랑의 굴레",
+          "emotions": [
+            "forever",
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 1월 7일 스토크 항목"
+        },
+        {
+          "text": "변치 않는 아름다움",
+          "original": "Stock — Lasting beauty.",
+          "emotions": [
+            "forever",
+            "beauty"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "stock_white",
+      "photoCredit": null,
+      "market": {
+        "item": "스톡크",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "stock_pink",
+      "flowerId": "stock",
+      "name": "분홍 스토크",
+      "nameEn": "Pink stock",
+      "scientificName": "Matthiola incana",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "영원한 아름다움, 사랑의 굴레",
+          "emotions": [
+            "forever",
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 1월 7일 스토크 항목"
+        },
+        {
+          "text": "변치 않는 아름다움",
+          "original": "Stock — Lasting beauty.",
+          "emotions": [
+            "forever",
+            "beauty"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "stock_pink",
+      "photoCredit": null,
+      "market": {
+        "item": "스톡크",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "freesia_white",
+      "flowerId": "freesia",
+      "name": "흰 프리지아",
+      "nameEn": "White freesia",
+      "scientificName": "Freesia refracta",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "순결, 순진한 마음",
+          "emotions": [
+            "purity"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 2월 23일 프리지아 항목"
+        },
+        {
+          "text": "새로운 시작을 응원합니다, 천진난만, 자기자랑, 청함, 순결, 영원한 우정",
+          "emotions": [
+            "cheer",
+            "purity"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "kowiki_freesia"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "freesia_white",
+      "photoCredit": null,
+      "market": {
+        "item": "프리지아",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
     }
   ]
 }
