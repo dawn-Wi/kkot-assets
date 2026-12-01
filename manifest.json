@@ -1,0 +1,1147 @@
+{
+ "catalogVersion": 2,
+ "catalog": "flowers.json",
+ "assets": {
+  "bouquet_armeria_pink_c1": "bouquets/armeria_pink_c1.jpg",
+  "bouquet_armeria_pink_c2": "bouquets/armeria_pink_c2.jpg",
+  "bouquet_armeria_pink_c3": "bouquets/armeria_pink_c3.jpg",
+  "bouquet_aster_purple_c1": "bouquets/aster_purple_c1.jpg",
+  "bouquet_aster_purple_c2": "bouquets/aster_purple_c2.jpg",
+  "bouquet_aster_purple_c3": "bouquets/aster_purple_c3.jpg",
+  "bouquet_calla_white_c1": "bouquets/calla_white_c1.jpg",
+  "bouquet_calla_white_c2": "bouquets/calla_white_c2.jpg",
+  "bouquet_calla_white_c3": "bouquets/calla_white_c3.jpg",
+  "bouquet_camellia_red_c1": "bouquets/camellia_red_c1.jpg",
+  "bouquet_camellia_red_c2": "bouquets/camellia_red_c2.jpg",
+  "bouquet_camellia_red_c3": "bouquets/camellia_red_c3.jpg",
+  "bouquet_campanula_purple_c1": "bouquets/campanula_purple_c1.jpg",
+  "bouquet_campanula_purple_c2": "bouquets/campanula_purple_c2.jpg",
+  "bouquet_campanula_purple_c3": "bouquets/campanula_purple_c3.jpg",
+  "bouquet_carnation_pink_c1": "bouquets/carnation_pink_c1.jpg",
+  "bouquet_carnation_pink_c2": "bouquets/carnation_pink_c2.jpg",
+  "bouquet_carnation_pink_c3": "bouquets/carnation_pink_c3.jpg",
+  "bouquet_carnation_red_c1": "bouquets/carnation_red_c1.jpg",
+  "bouquet_carnation_red_c2": "bouquets/carnation_red_c2.jpg",
+  "bouquet_carnation_red_c3": "bouquets/carnation_red_c3.jpg",
+  "bouquet_carnation_white_c1": "bouquets/carnation_white_c1.jpg",
+  "bouquet_carnation_white_c2": "bouquets/carnation_white_c2.jpg",
+  "bouquet_carnation_white_c3": "bouquets/carnation_white_c3.jpg",
+  "bouquet_cornflower_blue_c1": "bouquets/cornflower_blue_c1.jpg",
+  "bouquet_cornflower_blue_c2": "bouquets/cornflower_blue_c2.jpg",
+  "bouquet_cornflower_blue_c3": "bouquets/cornflower_blue_c3.jpg",
+  "bouquet_cosmos_pink_c1": "bouquets/cosmos_pink_c1.jpg",
+  "bouquet_cosmos_pink_c2": "bouquets/cosmos_pink_c2.jpg",
+  "bouquet_cosmos_pink_c3": "bouquets/cosmos_pink_c3.jpg",
+  "bouquet_dahlia_orange_c1": "bouquets/dahlia_orange_c1.jpg",
+  "bouquet_dahlia_orange_c2": "bouquets/dahlia_orange_c2.jpg",
+  "bouquet_dahlia_orange_c3": "bouquets/dahlia_orange_c3.jpg",
+  "bouquet_daisy_white_c1": "bouquets/daisy_white_c1.jpg",
+  "bouquet_daisy_white_c2": "bouquets/daisy_white_c2.jpg",
+  "bouquet_daisy_white_c3": "bouquets/daisy_white_c3.jpg",
+  "bouquet_forgetmenot_blue_c1": "bouquets/forgetmenot_blue_c1.jpg",
+  "bouquet_forgetmenot_blue_c2": "bouquets/forgetmenot_blue_c2.jpg",
+  "bouquet_forgetmenot_blue_c3": "bouquets/forgetmenot_blue_c3.jpg",
+  "bouquet_freesia_yellow_c1": "bouquets/freesia_yellow_c1.jpg",
+  "bouquet_freesia_yellow_c2": "bouquets/freesia_yellow_c2.jpg",
+  "bouquet_freesia_yellow_c3": "bouquets/freesia_yellow_c3.jpg",
+  "bouquet_gomphrena_purple_c1": "bouquets/gomphrena_purple_c1.jpg",
+  "bouquet_gomphrena_purple_c2": "bouquets/gomphrena_purple_c2.jpg",
+  "bouquet_gomphrena_purple_c3": "bouquets/gomphrena_purple_c3.jpg",
+  "bouquet_gypsophila_white_c1": "bouquets/gypsophila_white_c1.jpg",
+  "bouquet_gypsophila_white_c2": "bouquets/gypsophila_white_c2.jpg",
+  "bouquet_gypsophila_white_c3": "bouquets/gypsophila_white_c3.jpg",
+  "bouquet_hyacinth_blue_c1": "bouquets/hyacinth_blue_c1.jpg",
+  "bouquet_hyacinth_blue_c2": "bouquets/hyacinth_blue_c2.jpg",
+  "bouquet_hyacinth_blue_c3": "bouquets/hyacinth_blue_c3.jpg",
+  "bouquet_iris_purple_c1": "bouquets/iris_purple_c1.jpg",
+  "bouquet_iris_purple_c2": "bouquets/iris_purple_c2.jpg",
+  "bouquet_iris_purple_c3": "bouquets/iris_purple_c3.jpg",
+  "bouquet_lilac_purple_c1": "bouquets/lilac_purple_c1.jpg",
+  "bouquet_lilac_purple_c2": "bouquets/lilac_purple_c2.jpg",
+  "bouquet_lilac_purple_c3": "bouquets/lilac_purple_c3.jpg",
+  "bouquet_lily_white_c1": "bouquets/lily_white_c1.jpg",
+  "bouquet_lily_white_c2": "bouquets/lily_white_c2.jpg",
+  "bouquet_lily_white_c3": "bouquets/lily_white_c3.jpg",
+  "bouquet_lilyvalley_white_c1": "bouquets/lilyvalley_white_c1.jpg",
+  "bouquet_lilyvalley_white_c2": "bouquets/lilyvalley_white_c2.jpg",
+  "bouquet_lilyvalley_white_c3": "bouquets/lilyvalley_white_c3.jpg",
+  "bouquet_lisianthus_purple_c1": "bouquets/lisianthus_purple_c1.jpg",
+  "bouquet_lisianthus_purple_c2": "bouquets/lisianthus_purple_c2.jpg",
+  "bouquet_lisianthus_purple_c3": "bouquets/lisianthus_purple_c3.jpg",
+  "bouquet_pansy_yellow_c1": "bouquets/pansy_yellow_c1.jpg",
+  "bouquet_pansy_yellow_c2": "bouquets/pansy_yellow_c2.jpg",
+  "bouquet_pansy_yellow_c3": "bouquets/pansy_yellow_c3.jpg",
+  "bouquet_peony_pink_c1": "bouquets/peony_pink_c1.jpg",
+  "bouquet_peony_pink_c2": "bouquets/peony_pink_c2.jpg",
+  "bouquet_peony_pink_c3": "bouquets/peony_pink_c3.jpg",
+  "bouquet_phalaenopsis_white_c1": "bouquets/phalaenopsis_white_c1.jpg",
+  "bouquet_phalaenopsis_white_c2": "bouquets/phalaenopsis_white_c2.jpg",
+  "bouquet_phalaenopsis_white_c3": "bouquets/phalaenopsis_white_c3.jpg",
+  "bouquet_poppy_red_c1": "bouquets/poppy_red_c1.jpg",
+  "bouquet_poppy_red_c2": "bouquets/poppy_red_c2.jpg",
+  "bouquet_poppy_red_c3": "bouquets/poppy_red_c3.jpg",
+  "bouquet_ranunculus_orange_c1": "bouquets/ranunculus_orange_c1.jpg",
+  "bouquet_ranunculus_orange_c2": "bouquets/ranunculus_orange_c2.jpg",
+  "bouquet_ranunculus_orange_c3": "bouquets/ranunculus_orange_c3.jpg",
+  "bouquet_rose_orange_c1": "bouquets/rose_orange_c1.jpg",
+  "bouquet_rose_orange_c2": "bouquets/rose_orange_c2.jpg",
+  "bouquet_rose_orange_c3": "bouquets/rose_orange_c3.jpg",
+  "bouquet_rose_pink_c1": "bouquets/rose_pink_c1.jpg",
+  "bouquet_rose_pink_c2": "bouquets/rose_pink_c2.jpg",
+  "bouquet_rose_pink_c3": "bouquets/rose_pink_c3.jpg",
+  "bouquet_rose_red_c1": "bouquets/rose_red_c1.jpg",
+  "bouquet_rose_red_c2": "bouquets/rose_red_c2.jpg",
+  "bouquet_rose_red_c3": "bouquets/rose_red_c3.jpg",
+  "bouquet_rose_white_c1": "bouquets/rose_white_c1.jpg",
+  "bouquet_rose_white_c2": "bouquets/rose_white_c2.jpg",
+  "bouquet_rose_white_c3": "bouquets/rose_white_c3.jpg",
+  "bouquet_rudbeckia_yellow_c1": "bouquets/rudbeckia_yellow_c1.jpg",
+  "bouquet_rudbeckia_yellow_c2": "bouquets/rudbeckia_yellow_c2.jpg",
+  "bouquet_rudbeckia_yellow_c3": "bouquets/rudbeckia_yellow_c3.jpg",
+  "bouquet_snowdrop_white_c1": "bouquets/snowdrop_white_c1.jpg",
+  "bouquet_snowdrop_white_c2": "bouquets/snowdrop_white_c2.jpg",
+  "bouquet_snowdrop_white_c3": "bouquets/snowdrop_white_c3.jpg",
+  "bouquet_statice_purple_c1": "bouquets/statice_purple_c1.jpg",
+  "bouquet_statice_purple_c2": "bouquets/statice_purple_c2.jpg",
+  "bouquet_statice_purple_c3": "bouquets/statice_purple_c3.jpg",
+  "bouquet_stock_purple_c1": "bouquets/stock_purple_c1.jpg",
+  "bouquet_stock_purple_c2": "bouquets/stock_purple_c2.jpg",
+  "bouquet_stock_purple_c3": "bouquets/stock_purple_c3.jpg",
+  "bouquet_sunflower_yellow_c1": "bouquets/sunflower_yellow_c1.jpg",
+  "bouquet_sunflower_yellow_c2": "bouquets/sunflower_yellow_c2.jpg",
+  "bouquet_sunflower_yellow_c3": "bouquets/sunflower_yellow_c3.jpg",
+  "bouquet_sweetpea_pink_c1": "bouquets/sweetpea_pink_c1.jpg",
+  "bouquet_sweetpea_pink_c2": "bouquets/sweetpea_pink_c2.jpg",
+  "bouquet_sweetpea_pink_c3": "bouquets/sweetpea_pink_c3.jpg",
+  "bouquet_tulip_red_c1": "bouquets/tulip_red_c1.jpg",
+  "bouquet_tulip_red_c2": "bouquets/tulip_red_c2.jpg",
+  "bouquet_tulip_red_c3": "bouquets/tulip_red_c3.jpg",
+  "bouquet_violet_purple_c1": "bouquets/violet_purple_c1.jpg",
+  "bouquet_violet_purple_c2": "bouquets/violet_purple_c2.jpg",
+  "bouquet_violet_purple_c3": "bouquets/violet_purple_c3.jpg"
+ },
+ "bouquets": {
+  "armeria_pink": [
+   {
+    "asset": "bouquet_armeria_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_armeria_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_armeria_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "aster_purple": [
+   {
+    "asset": "bouquet_aster_purple_c1",
+    "label": "보라 톤온톤",
+    "with": [
+     "라벤더",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_aster_purple_c2",
+    "label": "보라·핑크",
+    "with": [
+     "분홍 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_aster_purple_c3",
+    "label": "보라·노랑 대비",
+    "with": [
+     "노란 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "calla_white": [
+   {
+    "asset": "bouquet_calla_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 소국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_calla_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_calla_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "연보라 리시안셔스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "camellia_red": [
+   {
+    "asset": "bouquet_camellia_red_c1",
+    "label": "빨강·분홍 톤온톤",
+    "with": [
+     "분홍 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_camellia_red_c2",
+    "label": "빨강·노랑 포인트",
+    "with": [
+     "노란 튤립",
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_camellia_red_c3",
+    "label": "빨강·화이트 클래식",
+    "with": [
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "campanula_purple": [
+   {
+    "asset": "bouquet_campanula_purple_c1",
+    "label": "보라 톤온톤",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_campanula_purple_c2",
+    "label": "보라·핑크",
+    "with": [
+     "분홍 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_campanula_purple_c3",
+    "label": "보라·노랑 대비",
+    "with": [
+     "노란 프리지아",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "carnation_pink": [
+   {
+    "asset": "bouquet_carnation_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_carnation_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_carnation_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "carnation_red": [
+   {
+    "asset": "bouquet_carnation_red_c1",
+    "label": "빨강·분홍 톤온톤",
+    "with": [
+     "분홍 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_carnation_red_c2",
+    "label": "빨강·노랑 포인트",
+    "with": [
+     "노란 튤립",
+     "흰 스프레이 장미",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_carnation_red_c3",
+    "label": "빨강·화이트 클래식",
+    "with": [
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "carnation_white": [
+   {
+    "asset": "bouquet_carnation_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 소국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_carnation_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_carnation_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "연보라 리시안셔스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "cornflower_blue": [
+   {
+    "asset": "bouquet_cornflower_blue_c1",
+    "label": "블루·화이트",
+    "with": [
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_cornflower_blue_c2",
+    "label": "블루·보라",
+    "with": [
+     "보라 스타티스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_cornflower_blue_c3",
+    "label": "블루·노랑 대비",
+    "with": [
+     "노란 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "cosmos_pink": [
+   {
+    "asset": "bouquet_cosmos_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_cosmos_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "연보라 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_cosmos_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "dahlia_orange": [
+   {
+    "asset": "bouquet_dahlia_orange_c1",
+    "label": "주황·피치 톤온톤",
+    "with": [
+     "피치 스프레이 장미",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_dahlia_orange_c2",
+    "label": "주황·노랑 비타민",
+    "with": [
+     "노란 튤립",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_dahlia_orange_c3",
+    "label": "주황·블루 대비",
+    "with": [
+     "파란 델피니움",
+     "흰 스프레이 장미",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "daisy_white": [
+   {
+    "asset": "bouquet_daisy_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 수국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_daisy_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_daisy_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "forgetmenot_blue": [
+   {
+    "asset": "bouquet_forgetmenot_blue_c1",
+    "label": "블루·화이트",
+    "with": [
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_forgetmenot_blue_c2",
+    "label": "블루·보라",
+    "with": [
+     "보라 스타티스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_forgetmenot_blue_c3",
+    "label": "블루·노랑 대비",
+    "with": [
+     "노란 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "freesia_yellow": [
+   {
+    "asset": "bouquet_freesia_yellow_c1",
+    "label": "노랑·화이트",
+    "with": [
+     "흰 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_freesia_yellow_c2",
+    "label": "노랑·주황 비타민",
+    "with": [
+     "주황 스프레이 장미",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_freesia_yellow_c3",
+    "label": "노랑·블루 대비",
+    "with": [
+     "파란 델피니움",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "gomphrena_purple": [
+   {
+    "asset": "bouquet_gomphrena_purple_c1",
+    "label": "보라 톤온톤",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_gomphrena_purple_c2",
+    "label": "보라·핑크",
+    "with": [
+     "분홍 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_gomphrena_purple_c3",
+    "label": "보라·노랑 대비",
+    "with": [
+     "노란 프리지아",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "gypsophila_white": [
+   {
+    "asset": "bouquet_gypsophila_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 수국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_gypsophila_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 스프레이 장미",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_gypsophila_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "연보라 리시안셔스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "hyacinth_blue": [
+   {
+    "asset": "bouquet_hyacinth_blue_c1",
+    "label": "블루·화이트",
+    "with": [
+     "흰 스프레이 장미",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_hyacinth_blue_c2",
+    "label": "블루·보라",
+    "with": [
+     "연보라 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_hyacinth_blue_c3",
+    "label": "블루·노랑 대비",
+    "with": [
+     "노란 프리지아",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "iris_purple": [
+   {
+    "asset": "bouquet_iris_purple_c1",
+    "label": "보라 톤온톤",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_iris_purple_c2",
+    "label": "보라·핑크",
+    "with": [
+     "분홍 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_iris_purple_c3",
+    "label": "보라·노랑 대비",
+    "with": [
+     "노란 프리지아",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "lilac_purple": [
+   {
+    "asset": "bouquet_lilac_purple_c1",
+    "label": "보라 톤온톤",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_lilac_purple_c2",
+    "label": "보라·핑크",
+    "with": [
+     "분홍 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_lilac_purple_c3",
+    "label": "보라·노랑 대비",
+    "with": [
+     "노란 프리지아",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "lily_white": [
+   {
+    "asset": "bouquet_lily_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 수국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_lily_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_lily_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "lilyvalley_white": [
+   {
+    "asset": "bouquet_lilyvalley_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 소국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_lilyvalley_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_lilyvalley_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "라벤더",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "lisianthus_purple": [
+   {
+    "asset": "bouquet_lisianthus_purple_c1",
+    "label": "보라 톤온톤",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_lisianthus_purple_c2",
+    "label": "보라·핑크",
+    "with": [
+     "분홍 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_lisianthus_purple_c3",
+    "label": "보라·노랑 대비",
+    "with": [
+     "노란 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "pansy_yellow": [
+   {
+    "asset": "bouquet_pansy_yellow_c1",
+    "label": "노랑·화이트",
+    "with": [
+     "흰 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_pansy_yellow_c2",
+    "label": "노랑·주황 비타민",
+    "with": [
+     "주황 스프레이 장미",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_pansy_yellow_c3",
+    "label": "노랑·블루 대비",
+    "with": [
+     "파란 델피니움",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "peony_pink": [
+   {
+    "asset": "bouquet_peony_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 스프레이 장미",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_peony_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "연보라 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_peony_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "phalaenopsis_white": [
+   {
+    "asset": "bouquet_phalaenopsis_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 소국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_phalaenopsis_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_phalaenopsis_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "라벤더",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "poppy_red": [
+   {
+    "asset": "bouquet_poppy_red_c1",
+    "label": "빨강·분홍 톤온톤",
+    "with": [
+     "분홍 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_poppy_red_c2",
+    "label": "빨강·노랑 포인트",
+    "with": [
+     "노란 스프레이 장미",
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_poppy_red_c3",
+    "label": "빨강·화이트 클래식",
+    "with": [
+     "흰 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "ranunculus_orange": [
+   {
+    "asset": "bouquet_ranunculus_orange_c1",
+    "label": "주황·피치 톤온톤",
+    "with": [
+     "피치 스프레이 장미",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_ranunculus_orange_c2",
+    "label": "주황·노랑 비타민",
+    "with": [
+     "노란 프리지아",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_ranunculus_orange_c3",
+    "label": "주황·블루 대비",
+    "with": [
+     "수레국화",
+     "흰 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "rose_orange": [
+   {
+    "asset": "bouquet_rose_orange_c1",
+    "label": "주황·피치 톤온톤",
+    "with": [
+     "피치 라넌큘러스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_rose_orange_c2",
+    "label": "주황·노랑 비타민",
+    "with": [
+     "노란 튤립",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_rose_orange_c3",
+    "label": "주황·블루 대비",
+    "with": [
+     "파란 델피니움",
+     "흰 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "rose_pink": [
+   {
+    "asset": "bouquet_rose_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_rose_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "연보라 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_rose_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "rose_red": [
+   {
+    "asset": "bouquet_rose_red_c1",
+    "label": "빨강·분홍 톤온톤",
+    "with": [
+     "분홍 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_rose_red_c2",
+    "label": "빨강·노랑 포인트",
+    "with": [
+     "노란 프리지아",
+     "흰 튤립",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_rose_red_c3",
+    "label": "빨강·화이트 클래식",
+    "with": [
+     "흰 튤립",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "rose_white": [
+   {
+    "asset": "bouquet_rose_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 소국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_rose_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_rose_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "라벤더",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "rudbeckia_yellow": [
+   {
+    "asset": "bouquet_rudbeckia_yellow_c1",
+    "label": "노랑·화이트",
+    "with": [
+     "흰 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_rudbeckia_yellow_c2",
+    "label": "노랑·주황 비타민",
+    "with": [
+     "주황 라넌큘러스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_rudbeckia_yellow_c3",
+    "label": "노랑·블루 대비",
+    "with": [
+     "수레국화",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "snowdrop_white": [
+   {
+    "asset": "bouquet_snowdrop_white_c1",
+    "label": "화이트·그린",
+    "with": [
+     "그린 수국",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_snowdrop_white_c2",
+    "label": "화이트·블러시",
+    "with": [
+     "분홍 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_snowdrop_white_c3",
+    "label": "화이트·라벤더",
+    "with": [
+     "보라 스타티스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "statice_purple": [
+   {
+    "asset": "bouquet_statice_purple_c1",
+    "label": "보라 톤온톤",
+    "with": [
+     "라벤더",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_statice_purple_c2",
+    "label": "보라·핑크",
+    "with": [
+     "분홍 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_statice_purple_c3",
+    "label": "보라·노랑 대비",
+    "with": [
+     "노란 스프레이 장미",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "stock_purple": [
+   {
+    "asset": "bouquet_stock_purple_c1",
+    "label": "보라 톤온톤",
+    "with": [
+     "연보라 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_stock_purple_c2",
+    "label": "보라·핑크",
+    "with": [
+     "분홍 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_stock_purple_c3",
+    "label": "보라·노랑 대비",
+    "with": [
+     "노란 스프레이 장미",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "sunflower_yellow": [
+   {
+    "asset": "bouquet_sunflower_yellow_c1",
+    "label": "노랑·화이트",
+    "with": [
+     "흰 튤립",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_sunflower_yellow_c2",
+    "label": "노랑·주황 비타민",
+    "with": [
+     "주황 스프레이 장미",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_sunflower_yellow_c3",
+    "label": "노랑·블루 대비",
+    "with": [
+     "파란 델피니움",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "sweetpea_pink": [
+   {
+    "asset": "bouquet_sweetpea_pink_c1",
+    "label": "분홍·피치 톤온톤",
+    "with": [
+     "피치 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_sweetpea_pink_c2",
+    "label": "분홍·보라 파스텔",
+    "with": [
+     "라벤더",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_sweetpea_pink_c3",
+    "label": "분홍·화이트",
+    "with": [
+     "흰 스프레이 장미",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "tulip_red": [
+   {
+    "asset": "bouquet_tulip_red_c1",
+    "label": "빨강·분홍 톤온톤",
+    "with": [
+     "분홍 리시안셔스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_tulip_red_c2",
+    "label": "빨강·노랑 포인트",
+    "with": [
+     "노란 스프레이 장미",
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_tulip_red_c3",
+    "label": "빨강·화이트 클래식",
+    "with": [
+     "흰 리시안셔스",
+     "유칼립투스"
+    ]
+   }
+  ],
+  "violet_purple": [
+   {
+    "asset": "bouquet_violet_purple_c1",
+    "label": "보라 톤온톤",
+    "with": [
+     "연보라 리시안셔스",
+     "유칼립투스"
+    ]
+   },
+   {
+    "asset": "bouquet_violet_purple_c2",
+    "label": "보라·핑크",
+    "with": [
+     "분홍 라넌큘러스",
+     "안개꽃"
+    ]
+   },
+   {
+    "asset": "bouquet_violet_purple_c3",
+    "label": "보라·노랑 대비",
+    "with": [
+     "노란 스프레이 장미",
+     "유칼립투스"
+    ]
+   }
+  ]
+ }
+}

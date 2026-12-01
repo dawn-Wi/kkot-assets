@@ -1,0 +1,2268 @@
+{
+  "version": 2,
+  "emotions": [
+    {
+      "id": "love",
+      "label": "사랑"
+    },
+    {
+      "id": "gratitude",
+      "label": "감사"
+    },
+    {
+      "id": "happiness",
+      "label": "행복"
+    },
+    {
+      "id": "purity",
+      "label": "순수"
+    },
+    {
+      "id": "cheer",
+      "label": "응원·축하"
+    },
+    {
+      "id": "comfort",
+      "label": "위로"
+    },
+    {
+      "id": "longing",
+      "label": "그리움"
+    },
+    {
+      "id": "forever",
+      "label": "영원"
+    },
+    {
+      "id": "flutter",
+      "label": "설렘"
+    },
+    {
+      "id": "beauty",
+      "label": "아름다움"
+    }
+  ],
+  "colors": [
+    {
+      "id": "red",
+      "label": "빨강",
+      "hex": "#C8102E"
+    },
+    {
+      "id": "pink",
+      "label": "분홍",
+      "hex": "#F4A6C0"
+    },
+    {
+      "id": "orange",
+      "label": "주황",
+      "hex": "#F28C28"
+    },
+    {
+      "id": "yellow",
+      "label": "노랑",
+      "hex": "#F6C445"
+    },
+    {
+      "id": "white",
+      "label": "흰색",
+      "hex": "#F5F1E8"
+    },
+    {
+      "id": "purple",
+      "label": "보라",
+      "hex": "#8E6BBF"
+    },
+    {
+      "id": "blue",
+      "label": "파랑",
+      "hex": "#4A7BD0"
+    }
+  ],
+  "targets": [
+    {
+      "id": "lover",
+      "label": "연인"
+    },
+    {
+      "id": "friend",
+      "label": "친구"
+    },
+    {
+      "id": "parents",
+      "label": "부모님"
+    },
+    {
+      "id": "family",
+      "label": "가족"
+    },
+    {
+      "id": "teacher",
+      "label": "선생님"
+    },
+    {
+      "id": "coworker",
+      "label": "동료·상사"
+    }
+  ],
+  "situations": [
+    {
+      "id": "birthday",
+      "label": "생일"
+    },
+    {
+      "id": "anniversary",
+      "label": "기념일"
+    },
+    {
+      "id": "graduation",
+      "label": "졸업·입학"
+    },
+    {
+      "id": "promotion",
+      "label": "승진·이직"
+    },
+    {
+      "id": "apology",
+      "label": "사과"
+    }
+  ],
+  "sources": [
+    {
+      "id": "nihhs",
+      "title": "꽃말사전 (오늘의 꽃)",
+      "publisher": "농촌진흥청 국립원예특작과학원",
+      "url": "https://www.nihhs.go.kr/usr/persnal/Flower_library.do?mc=MN0000000090"
+    },
+    {
+      "id": "rda_2023_05",
+      "title": "고마워요, 사랑해요 꽃으로 전하는 마음 (농촌진흥청 웹진 2023년 5월)",
+      "publisher": "농촌진흥청",
+      "url": "https://rda.go.kr/webzine/2023/05/sub3-5.html"
+    },
+    {
+      "id": "greenaway",
+      "title": "Language of Flowers (Kate Greenaway, 1884)",
+      "publisher": "Project Gutenberg #31591 (퍼블릭 도메인)",
+      "url": "https://www.gutenberg.org/ebooks/31591"
+    },
+    {
+      "id": "kowiki_rose",
+      "title": "장미 - 위키백과",
+      "publisher": "위키백과",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%AF%B8"
+    },
+    {
+      "id": "kowiki_carnation",
+      "title": "카네이션 - 위키백과",
+      "publisher": "위키백과",
+      "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%84%A4%EC%9D%B4%EC%85%98"
+    },
+    {
+      "id": "kowiki_freesia",
+      "title": "프리지어 - 위키백과",
+      "publisher": "위키백과",
+      "url": "https://ko.wikipedia.org/wiki/%ED%94%84%EB%A6%AC%EC%A7%80%EC%96%B4"
+    },
+    {
+      "id": "rda_2014_10",
+      "title": "농식품부·농촌진흥청, 리시안셔스를 10월의 꽃으로 추천 (2014년 10월 기사, 농촌진흥청 보도자료 인용)",
+      "publisher": "시대일보",
+      "url": "https://www.sidae.com/article/2014100209568016697"
+    },
+    {
+      "id": "at_flower_haa05",
+      "title": "품목·품종별 출하시기 (양재동 화훼공판장 2023~2025년 판매물량)",
+      "publisher": "한국농수산식품유통공사(aT) 화훼유통정보",
+      "url": "https://flower.at.or.kr/haa05/haa05.do"
+    },
+    {
+      "id": "rda_orchid",
+      "title": "'화사한 봄빛' 국산 난(蘭)의 세계로 초대합니다 (농촌진흥청 보도자료)",
+      "publisher": "대한민국 정책브리핑",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156549907"
+    }
+  ],
+  "variants": [
+    {
+      "id": "rose_red",
+      "flowerId": "rose",
+      "name": "빨간 장미",
+      "nameEn": "Red rose",
+      "scientificName": "Rosa",
+      "color": "red",
+      "meanings": [
+        {
+          "text": "열렬한 사랑",
+          "emotions": [
+            "love"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "kowiki_rose"
+          ],
+          "note": "색에 따른 꽃말: 적색"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "rose_red",
+      "photoCredit": {
+        "author": "Rameshng at Malayalam Wikipedia",
+        "license": "CC BY 3.0",
+        "file": "Rose_flower_at_the_Lalbaghgarden_Bangalore.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Rose_flower_at_the_Lalbaghgarden_Bangalore.jpg"
+      },
+      "market": {
+        "item": "장미",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "rose_pink",
+      "flowerId": "rose",
+      "name": "분홍 장미",
+      "nameEn": "Pink rose",
+      "scientificName": "Rosa",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "감명, 사랑의 맹세",
+          "emotions": [
+            "love",
+            "flutter"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "kowiki_rose"
+          ],
+          "note": "색에 따른 꽃말: 핑크색"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "rose_pink",
+      "photoCredit": {
+        "author": "Boopathi Raja123",
+        "license": "CC0",
+        "file": "Pink_Rose_flower-.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Pink_Rose_flower-.jpg"
+      },
+      "market": {
+        "item": "장미",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "rose_white",
+      "flowerId": "rose",
+      "name": "흰 장미",
+      "nameEn": "White rose",
+      "scientificName": "Rosa",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "순수, 결백, 비밀, 사랑의 한숨",
+          "emotions": [
+            "purity"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "kowiki_rose"
+          ],
+          "note": "색에 따른 꽃말: 백색"
+        },
+        {
+          "text": "나는 당신에게 어울리는 사람입니다",
+          "original": "Rose, White — I am worthy of you.",
+          "emotions": [
+            "love"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "rose_white",
+      "photoCredit": {
+        "author": "Maina Tudu",
+        "license": "CC0",
+        "file": "White_Rose_flower.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:White_Rose_flower.jpg"
+      },
+      "market": {
+        "item": "장미",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "rose_orange",
+      "flowerId": "rose",
+      "name": "주황 장미",
+      "nameEn": "Orange rose",
+      "scientificName": "Rosa",
+      "color": "orange",
+      "meanings": [
+        {
+          "text": "불타는 사랑",
+          "emotions": [
+            "love"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "kowiki_rose"
+          ],
+          "note": "색에 따른 꽃말: 적황색"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "rose_orange",
+      "photoCredit": {
+        "author": "liz west",
+        "license": "CC BY 2.0",
+        "file": "Orange-red_rose_on_white.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Orange-red_rose_on_white.jpg"
+      },
+      "market": {
+        "item": "장미",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "tulip_red",
+      "flowerId": "tulip",
+      "name": "빨간 튤립",
+      "nameEn": "Red tulip",
+      "scientificName": "Tulipa",
+      "color": "red",
+      "meanings": [
+        {
+          "text": "사랑의 고백",
+          "original": "Tulip, Red — Declaration of love.",
+          "emotions": [
+            "love",
+            "flutter"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "tulip_red",
+      "photoCredit": {
+        "author": "Khaustov Vladimir",
+        "license": "CC BY 4.0",
+        "file": "Red_Tulip.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Red_Tulip.jpg"
+      },
+      "market": {
+        "item": "튜립",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "carnation_red",
+      "flowerId": "carnation",
+      "name": "빨간 카네이션",
+      "nameEn": "Red carnation",
+      "scientificName": "Dianthus caryophyllus",
+      "color": "red",
+      "meanings": [
+        {
+          "text": "사랑, 감사",
+          "emotions": [
+            "love",
+            "gratitude"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "rda_2023_05"
+          ],
+          "note": "빨간색과 분홍색 카네이션"
+        },
+        {
+          "text": "깊은 사랑과 애정",
+          "emotions": [
+            "love"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "kowiki_carnation"
+          ],
+          "note": "진한 빨간색 카네이션"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "carnation_red",
+      "photoCredit": {
+        "author": "Sheila Sund from Salem, United States",
+        "license": "CC BY 2.0",
+        "file": "Red_Carnation_(31600602638).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Red_Carnation_%2831600602638%29.jpg"
+      },
+      "market": {
+        "item": "카네이션",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "carnation_pink",
+      "flowerId": "carnation",
+      "name": "분홍 카네이션",
+      "nameEn": "Pink carnation",
+      "scientificName": "Dianthus caryophyllus",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "사랑, 감사",
+          "emotions": [
+            "love",
+            "gratitude"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "rda_2023_05"
+          ],
+          "note": "빨간색과 분홍색 카네이션"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "carnation_pink",
+      "photoCredit": {
+        "author": "Kain Kalju",
+        "license": "CC BY 2.0",
+        "file": "Bouquet_of_pink_carnations.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bouquet_of_pink_carnations.jpg"
+      },
+      "market": {
+        "item": "카네이션",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "carnation_white",
+      "flowerId": "carnation",
+      "name": "흰 카네이션",
+      "nameEn": "White carnation",
+      "scientificName": "Dianthus caryophyllus",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "순수한 사랑과 행운",
+          "emotions": [
+            "purity",
+            "love"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "kowiki_carnation"
+          ],
+          "note": "흰색 카네이션"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "carnation_white",
+      "photoCredit": {
+        "author": "Forest and Kim Starr",
+        "license": "CC BY 3.0 us",
+        "file": "Starr-070730-7931-Dianthus_caryophyllus-flowers_white-Foodland_Pukalani-Maui_(24262465434).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Starr-070730-7931-Dianthus_caryophyllus-flowers_white-Foodland_Pukalani-Maui_%2824262465434%29.jpg"
+      },
+      "market": {
+        "item": "카네이션",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "freesia_yellow",
+      "flowerId": "freesia",
+      "name": "노란 프리지아",
+      "nameEn": "Yellow freesia",
+      "scientificName": "Freesia refracta",
+      "color": "yellow",
+      "meanings": [
+        {
+          "text": "순결, 순진한 마음",
+          "emotions": [
+            "purity"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 2월 23일 프리지아 항목"
+        },
+        {
+          "text": "새로운 시작을 응원합니다, 천진난만, 자기자랑, 청함, 순결, 영원한 우정",
+          "emotions": [
+            "cheer",
+            "purity"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "kowiki_freesia"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "freesia_yellow",
+      "photoCredit": {
+        "author": "Chihiro H",
+        "license": "CC BY 3.0",
+        "file": "Freesia_(148240031).jpeg",
+        "url": "https://commons.wikimedia.org/wiki/File:Freesia_%28148240031%29.jpeg"
+      },
+      "market": {
+        "item": "프리지아",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "sunflower_yellow",
+      "flowerId": "sunflower",
+      "name": "해바라기",
+      "nameEn": "Sunflower",
+      "scientificName": "Helianthus annuus",
+      "color": "yellow",
+      "meanings": [
+        {
+          "text": "동경, 숭배",
+          "emotions": [
+            "love"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 8월 31일 해바라기 항목"
+        },
+        {
+          "text": "흠모 (키 작은 해바라기)",
+          "original": "Sunflower, Dwarf — Adoration.",
+          "emotions": [
+            "love"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [
+        {
+          "text": "1884년 서양 꽃말 사전에는 키 큰 해바라기가 '오만(Haughtiness)'으로 기록되어 있어요.",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "sunflower_yellow",
+      "photoCredit": {
+        "author": "George Chernilevsky",
+        "license": "CC BY 4.0",
+        "file": "Sunflower_head_2026_G1.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Sunflower_head_2026_G1.jpg"
+      },
+      "market": {
+        "item": "해바라기",
+        "levels": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "gypsophila_white",
+      "flowerId": "gypsophila",
+      "name": "안개꽃",
+      "nameEn": "Baby's breath",
+      "scientificName": "Gypsophila",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "간절한 기쁨, 밝은 마음",
+          "emotions": [
+            "happiness"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 11월 16일 안개초 항목"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "gypsophila_white",
+      "photoCredit": {
+        "author": "PiPi",
+        "license": "Public domain",
+        "file": "Gypsophila_paniculata.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Gypsophila_paniculata.jpg"
+      },
+      "market": {
+        "item": "안개",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "lily_white",
+      "flowerId": "lily",
+      "name": "흰 백합",
+      "nameEn": "White lily",
+      "scientificName": "Lilium",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "순결, 깨끗한 마음",
+          "emotions": [
+            "purity"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 6월 10일 백합(나리) 항목"
+        },
+        {
+          "text": "순수, 다정함",
+          "original": "Lily, White — Purity. Sweetness.",
+          "emotions": [
+            "purity"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "lily_white",
+      "photoCredit": {
+        "author": "Bessi",
+        "license": "CC0",
+        "file": "Lilium_Candidum_(Madonna_Lily).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Lilium_Candidum_%28Madonna_Lily%29.jpg"
+      },
+      "market": {
+        "item": "백합",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "peony_pink",
+      "flowerId": "peony",
+      "name": "작약",
+      "nameEn": "Peony",
+      "scientificName": "Paeonia lactiflora",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "수줍음",
+          "emotions": [
+            "flutter"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 5월 18일 작약 항목"
+        }
+      ],
+      "cautions": [
+        {
+          "text": "1884년 서양 꽃말 사전에는 '부끄러움, 수줍음(Shame. Bashfulness.)'으로 기록되어 있어요.",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "peony_pink",
+      "photoCredit": {
+        "author": "Charvex",
+        "license": "Public domain",
+        "file": "Paeonia_lactiflora_Pink_Hawaiian_Coral.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Paeonia_lactiflora_Pink_Hawaiian_Coral.jpg"
+      },
+      "market": {
+        "item": "작약",
+        "levels": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "ranunculus_orange",
+      "flowerId": "ranunculus",
+      "name": "라넌큘러스",
+      "nameEn": "Ranunculus",
+      "scientificName": "Ranunculus asiaticus",
+      "color": "orange",
+      "meanings": [
+        {
+          "text": "비난, 화사한 매력",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 4월 3일 라넌큘러스 항목"
+        },
+        {
+          "text": "당신은 매력으로 빛나요",
+          "original": "Ranunculus — You are radiant with charms.",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [
+        {
+          "text": "국립원예특작과학원 꽃말사전에는 '화사한 매력'과 함께 '비난'도 기록되어 있어요.",
+          "sourceIds": [
+            "nihhs"
+          ]
+        }
+      ],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "ranunculus_orange",
+      "photoCredit": {
+        "author": "Ruff tuff cream puff",
+        "license": "CC0",
+        "file": "Ranunculus_asiaticus_mache_orange.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ranunculus_asiaticus_mache_orange.jpg"
+      },
+      "market": {
+        "item": "라넌큘러스",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "stock_purple",
+      "flowerId": "stock",
+      "name": "스토크",
+      "nameEn": "Stock",
+      "scientificName": "Matthiola incana",
+      "color": "purple",
+      "meanings": [
+        {
+          "text": "영원한 아름다움, 사랑의 굴레",
+          "emotions": [
+            "forever",
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 1월 7일 스토크 항목"
+        },
+        {
+          "text": "변치 않는 아름다움",
+          "original": "Stock — Lasting beauty.",
+          "emotions": [
+            "forever",
+            "beauty"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "stock_purple",
+      "photoCredit": {
+        "author": "Eugeniusz Kazimirowski",
+        "license": "Public domain",
+        "file": "Eugeniusz_Kazimirowski_-_Lewkonie.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Eugeniusz_Kazimirowski_-_Lewkonie.jpg"
+      },
+      "market": {
+        "item": "스톡크",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "sweetpea_pink",
+      "flowerId": "sweetpea",
+      "name": "스위트피",
+      "nameEn": "Sweet pea",
+      "scientificName": "Lathyrus odoratus",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "기쁨, 가련",
+          "emotions": [
+            "happiness"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 2월 10일 스위트피 항목"
+        },
+        {
+          "text": "섬세한 즐거움",
+          "original": "Sweet Pea — Delicate pleasures.",
+          "emotions": [
+            "happiness"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "sweetpea_pink",
+      "photoCredit": {
+        "author": "James Johnstone",
+        "license": "CC BY 2.0",
+        "file": "Sweet_Pea_-_Princess_Elizabeth.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Sweet_Pea_-_Princess_Elizabeth.jpg"
+      },
+      "market": {
+        "item": "스위트피",
+        "levels": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "hyacinth_blue",
+      "flowerId": "hyacinth",
+      "name": "파란 히아신스",
+      "nameEn": "Blue hyacinth",
+      "scientificName": "Hyacinthus orientalis",
+      "color": "blue",
+      "meanings": [
+        {
+          "text": "마음의 기쁨, 승리",
+          "emotions": [
+            "happiness",
+            "cheer"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 3월 21일 히아신스 항목"
+        },
+        {
+          "text": "놀이, 유희",
+          "original": "Hyacinth — Sport. Game. Play.",
+          "emotions": [
+            "happiness"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "hyacinth_blue",
+      "photoCredit": {
+        "author": "Juhu (assumed)",
+        "license": "Public domain",
+        "file": "Hyacinth.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Hyacinth.jpg"
+      },
+      "market": {
+        "item": "히야신스",
+        "levels": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "lilyvalley_white",
+      "flowerId": "lilyvalley",
+      "name": "은방울꽃",
+      "nameEn": "Lily of the valley",
+      "scientificName": "Convallaria keiskei",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "틀림없이 행복해 집니다.",
+          "emotions": [
+            "happiness"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 5월 17일 은방울꽃 항목"
+        },
+        {
+          "text": "행복의 귀환",
+          "original": "Lily of the Valley — Return of happiness.",
+          "emotions": [
+            "happiness"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "lilyvalley_white",
+      "photoCredit": {
+        "author": "Alex Abair",
+        "license": "CC BY 4.0",
+        "file": "Convallaria_majalis_378348211.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Convallaria_majalis_378348211.jpg"
+      },
+      "market": null
+    },
+    {
+      "id": "daisy_white",
+      "flowerId": "daisy",
+      "name": "데이지",
+      "nameEn": "English daisy",
+      "scientificName": "Bellis perennis",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "순진, 평화",
+          "emotions": [
+            "purity"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 3월 3일 잉글리쉬데이지 항목"
+        },
+        {
+          "text": "순수함",
+          "original": "Daisy — Innocence.",
+          "emotions": [
+            "purity"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "daisy_white",
+      "photoCredit": {
+        "author": "Tournasol7",
+        "license": "CC BY 4.0",
+        "file": "Bellis_perennis_in_Aveyron_(22).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bellis_perennis_in_Aveyron_%2822%29.jpg"
+      },
+      "market": null
+    },
+    {
+      "id": "iris_purple",
+      "flowerId": "iris",
+      "name": "아이리스",
+      "nameEn": "Iris",
+      "scientificName": "Iris",
+      "color": "purple",
+      "meanings": [
+        {
+          "text": "좋은 소식, 변덕스러움",
+          "emotions": [
+            "cheer"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 4월 18일 아이리스 항목"
+        },
+        {
+          "text": "전하는 말",
+          "original": "Iris — Message.",
+          "emotions": [
+            "cheer"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [
+        {
+          "text": "국립원예특작과학원 꽃말사전에는 '좋은 소식'과 함께 '변덕스러움'도 기록되어 있어요.",
+          "sourceIds": [
+            "nihhs"
+          ]
+        }
+      ],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "iris_purple",
+      "photoCredit": {
+        "author": "Retro Lenses",
+        "license": "CC BY 4.0",
+        "file": "Purple_Iris_flower.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Purple_Iris_flower.jpg"
+      },
+      "market": {
+        "item": "아이리스",
+        "levels": [
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "statice_purple",
+      "flowerId": "statice",
+      "name": "스타티스",
+      "nameEn": "Statice",
+      "scientificName": "Limonium sinuatum",
+      "color": "purple",
+      "meanings": [
+        {
+          "text": "영원한 사랑",
+          "emotions": [
+            "love",
+            "forever"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 5월 15일 스타티스 항목"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "statice_purple",
+      "photoCredit": {
+        "author": "Neelix",
+        "license": "Public domain",
+        "file": "LimoniumSinuatum.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:LimoniumSinuatum.jpg"
+      },
+      "market": {
+        "item": "스타티스",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "calla_white",
+      "flowerId": "calla",
+      "name": "카라",
+      "nameEn": "Calla lily",
+      "scientificName": "Zantedeschia aethiopica",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "환희, 열정",
+          "emotions": [
+            "happiness"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 11월 12일 칼라 항목"
+        },
+        {
+          "text": "장엄한 아름다움",
+          "original": "Calla Æthiopica — Magnificent Beauty.",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "calla_white",
+      "photoCredit": {
+        "author": "Alan Vernon",
+        "license": "CC BY 2.0",
+        "file": "Calla_Lily_(Zantedeschia_aethiopica).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Calla_Lily_%28Zantedeschia_aethiopica%29.jpg"
+      },
+      "market": {
+        "item": "칼라",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "camellia_red",
+      "flowerId": "camellia",
+      "name": "빨간 동백",
+      "nameEn": "Red camellia",
+      "scientificName": "Camellia japonica",
+      "color": "red",
+      "meanings": [
+        {
+          "text": "겸손한 아름다움, 자랑",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 2월 3일 동백나무 항목"
+        },
+        {
+          "text": "꾸밈없는 탁월함",
+          "original": "Camellia Japonica, Red — Unpretending excellence.",
+          "emotions": [
+            "beauty"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "camellia_red",
+      "photoCredit": {
+        "author": "Bengt Nyman",
+        "license": "CC BY 2.0",
+        "file": "Madeira_3584.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Madeira_3584.jpg"
+      },
+      "market": {
+        "item": "동백",
+        "levels": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "dahlia_orange",
+      "flowerId": "dahlia",
+      "name": "다알리아",
+      "nameEn": "Dahlia",
+      "scientificName": "Dahlia",
+      "color": "orange",
+      "meanings": [
+        {
+          "text": "감사, 우아",
+          "emotions": [
+            "gratitude",
+            "beauty"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 8월 5일 다알리아 항목"
+        }
+      ],
+      "cautions": [
+        {
+          "text": "1884년 서양 꽃말 사전에는 '불안정(Instability)'으로 기록되어 있어요.",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "dahlia_orange",
+      "photoCredit": {
+        "author": "Rojun2008",
+        "license": "CC0",
+        "file": "Sunlight_Peach_Orange_Dahlia_Blossom.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Sunlight_Peach_Orange_Dahlia_Blossom.jpg"
+      },
+      "market": {
+        "item": "다알리아",
+        "levels": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "cosmos_pink",
+      "flowerId": "cosmos",
+      "name": "코스모스",
+      "nameEn": "Cosmos",
+      "scientificName": "Cosmos bipinnatus",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "소녀의 순정",
+          "emotions": [
+            "flutter",
+            "purity"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 9월 22일 코스모스 항목"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "cosmos_pink",
+      "photoCredit": {
+        "author": "George Chernilevsky",
+        "license": "CC BY 4.0",
+        "file": "Cosmos_bipinnatus_2026_G1.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Cosmos_bipinnatus_2026_G1.jpg"
+      },
+      "market": {
+        "item": "코스모스",
+        "levels": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          0
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "forgetmenot_blue",
+      "flowerId": "forgetmenot",
+      "name": "물망초",
+      "nameEn": "Forget-me-not",
+      "scientificName": "Myosotis",
+      "color": "blue",
+      "meanings": [
+        {
+          "text": "진실한 사랑, 나를 잊지 마세요.",
+          "emotions": [
+            "love",
+            "longing"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 4월 10일 물망초 항목"
+        },
+        {
+          "text": "진실한 사랑, 나를 잊지 마세요",
+          "original": "Forget Me Not — True love. Forget me not.",
+          "emotions": [
+            "love",
+            "longing"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "forgetmenot_blue",
+      "photoCredit": {
+        "author": "Neelix at English Wikipedia",
+        "license": "Public domain",
+        "file": "Myosotis_Blue_flowers.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Myosotis_Blue_flowers.jpg"
+      },
+      "market": {
+        "item": "물망초",
+        "levels": [
+          1,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "pansy_yellow",
+      "flowerId": "pansy",
+      "name": "노란 팬지",
+      "nameEn": "Yellow pansy",
+      "scientificName": "Viola × wittrockiana",
+      "color": "yellow",
+      "meanings": [
+        {
+          "text": "쾌활한 마음, 나를 생각해 주세요.",
+          "emotions": [
+            "happiness",
+            "longing"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 3월 19일 팬지 항목"
+        },
+        {
+          "text": "생각",
+          "original": "Pansy — Thoughts.",
+          "emotions": [
+            "longing"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "pansy_yellow",
+      "photoCredit": {
+        "author": "Shixart1985",
+        "license": "CC BY 2.0",
+        "file": "Close-up_of_a_black_and_yellow_pansy_flower_with_a_blurry_background.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_black_and_yellow_pansy_flower_with_a_blurry_background.jpg"
+      },
+      "market": null
+    },
+    {
+      "id": "violet_purple",
+      "flowerId": "violet",
+      "name": "제비꽃",
+      "nameEn": "Violet",
+      "scientificName": "Viola mandshurica",
+      "color": "purple",
+      "meanings": [
+        {
+          "text": "나를 생각해 주세요, 순진한 사랑",
+          "emotions": [
+            "longing",
+            "love"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 3월 12일 제비꽃 항목"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "violet_purple",
+      "photoCredit": {
+        "author": "Juni from Kyoto, Japan",
+        "license": "CC BY 2.0",
+        "file": "Viola_mandshurica_2.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Viola_mandshurica_2.jpg"
+      },
+      "market": null
+    },
+    {
+      "id": "lilac_purple",
+      "flowerId": "lilac",
+      "name": "보라 라일락",
+      "nameEn": "Purple lilac",
+      "scientificName": "Syringa vulgaris",
+      "color": "purple",
+      "meanings": [
+        {
+          "text": "젊은 날의 추억",
+          "emotions": [
+            "longing"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 4월 4일 라일락 항목"
+        },
+        {
+          "text": "사랑의 첫 감정",
+          "original": "Lilac, Purple — First emotions of love.",
+          "emotions": [
+            "flutter",
+            "love"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "lilac_purple",
+      "photoCredit": {
+        "author": "Steffen Bauer (www.saatpilot.de)",
+        "license": "CC BY 4.0",
+        "file": "Syringa_vulgaris_(common_lilac),_flowers,_close-up_(SaatPilot).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Syringa_vulgaris_%28common_lilac%29%2C_flowers%2C_close-up_%28SaatPilot%29.jpg"
+      },
+      "market": {
+        "item": "라일락",
+        "levels": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "phalaenopsis_white",
+      "flowerId": "phalaenopsis",
+      "name": "흰 호접란",
+      "nameEn": "White moth orchid",
+      "scientificName": "Phalaenopsis",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "당신을 사랑합니다.",
+          "emotions": [
+            "love"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 12월 16일 팔레놉시스(호접란) 항목"
+        },
+        {
+          "text": "행복이 날아온다",
+          "emotions": [
+            "happiness"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "rda_orchid"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "phalaenopsis_white",
+      "photoCredit": {
+        "author": "geoff mckay from Palmerston North, New Zealand",
+        "license": "CC BY 2.0",
+        "file": "Phalaenopsis_c.v._orchid_(49376467972).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Phalaenopsis_c.v._orchid_%2849376467972%29.jpg"
+      },
+      "market": {
+        "item": "호접란",
+        "levels": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "lisianthus_purple",
+      "flowerId": "lisianthus",
+      "name": "리시안셔스",
+      "nameEn": "Lisianthus",
+      "scientificName": "Eustoma grandiflorum",
+      "color": "purple",
+      "meanings": [
+        {
+          "text": "변치 않는 사랑, 우아함, 아름다움, 상냥함, 모성애와 행복",
+          "emotions": [
+            "love",
+            "forever",
+            "beauty",
+            "happiness"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "rda_2014_10"
+          ],
+          "note": "2014년 10월의 꽃 추천 보도"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "lisianthus_purple",
+      "photoCredit": {
+        "author": "Amaury Laporte",
+        "license": "CC BY 2.0",
+        "file": "Lisianthus_Flowers_-_Echo_Blue_-_but_more_like_purple_2.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Lisianthus_Flowers_-_Echo_Blue_-_but_more_like_purple_2.jpg"
+      },
+      "market": {
+        "item": "리시안사스",
+        "levels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "cornflower_blue",
+      "flowerId": "cornflower",
+      "name": "수레국화",
+      "nameEn": "Cornflower",
+      "scientificName": "Centaurea cyanus",
+      "color": "blue",
+      "meanings": [
+        {
+          "text": "행복, 섬세, 유쾌",
+          "emotions": [
+            "happiness"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 7월 23일 센토레아(수레국화) 항목"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "cornflower_blue",
+      "photoCredit": {
+        "author": "Robert Flogaus-Faust",
+        "license": "CC BY 4.0",
+        "file": "Centaurea_cyanus_RF.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Centaurea_cyanus_RF.jpg"
+      },
+      "market": {
+        "item": "수레국",
+        "levels": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "poppy_red",
+      "flowerId": "poppy",
+      "name": "빨간 꽃양귀비",
+      "nameEn": "Red poppy",
+      "scientificName": "Papaver rhoeas",
+      "color": "red",
+      "meanings": [
+        {
+          "text": "위안",
+          "emotions": [
+            "comfort"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 7월 28일 꽃양귀비 항목"
+        },
+        {
+          "text": "위로",
+          "original": "Poppy, Red — Consolation.",
+          "emotions": [
+            "comfort"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "poppy_red",
+      "photoCredit": {
+        "author": "Anna.Massini",
+        "license": "CC BY 4.0",
+        "file": "Papavero_selvatico_-_Papaver_rhoeas.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Papavero_selvatico_-_Papaver_rhoeas.jpg"
+      },
+      "market": null
+    },
+    {
+      "id": "gomphrena_purple",
+      "flowerId": "gomphrena",
+      "name": "천일홍",
+      "nameEn": "Globe amaranth",
+      "scientificName": "Gomphrena globosa",
+      "color": "purple",
+      "meanings": [
+        {
+          "text": "불후, 불변",
+          "emotions": [
+            "forever"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 10월 25일 천일홍 항목"
+        },
+        {
+          "text": "불멸, 시들지 않는 사랑",
+          "original": "Amaranth (Globe) — Immortality. Unfading love.",
+          "emotions": [
+            "forever",
+            "love"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "gomphrena_purple",
+      "photoCredit": {
+        "author": "David E Mead",
+        "license": "CC0",
+        "file": "Globe_amaranth_(Gomphrena_globosa)_Buton_Island.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Globe_amaranth_%28Gomphrena_globosa%29_Buton_Island.jpg"
+      },
+      "market": {
+        "item": "천일홍",
+        "levels": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "rudbeckia_yellow",
+      "flowerId": "rudbeckia",
+      "name": "루드베키아",
+      "nameEn": "Rudbeckia",
+      "scientificName": "Rudbeckia",
+      "color": "yellow",
+      "meanings": [
+        {
+          "text": "영원한 행복",
+          "emotions": [
+            "happiness",
+            "forever"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 8월 9일 루드베키아 항목"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "rudbeckia_yellow",
+      "photoCredit": {
+        "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+        "license": "CC0",
+        "file": "Rudbeckia_hirta,_(_black-eyed-susans,)_(18978433569).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Rudbeckia_hirta%2C_%28_black-eyed-susans%2C%29_%2818978433569%29.jpg"
+      },
+      "market": {
+        "item": "루드베키아",
+        "levels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          0,
+          0
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "aster_purple",
+      "flowerId": "aster",
+      "name": "과꽃",
+      "nameEn": "China aster",
+      "scientificName": "Callistephus chinensis",
+      "color": "purple",
+      "meanings": [
+        {
+          "text": "믿는 사랑, 추억",
+          "emotions": [
+            "love",
+            "longing"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 7월 1일 과꽃 항목"
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "aster_purple",
+      "photoCredit": {
+        "author": "Yercaud-elango",
+        "license": "CC BY 4.0",
+        "file": "Callistephus_chinensis-2-hrs-yercaud-salem-India.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Callistephus_chinensis-2-hrs-yercaud-salem-India.jpg"
+      },
+      "market": {
+        "item": "과꽃",
+        "levels": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "campanula_purple",
+      "flowerId": "campanula",
+      "name": "캄파눌라",
+      "nameEn": "Canterbury bells",
+      "scientificName": "Campanula medium",
+      "color": "purple",
+      "meanings": [
+        {
+          "text": "감사의 표시",
+          "original": "Canterbury Bell — Acknowledgement.",
+          "emotions": [
+            "gratitude"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "campanula_purple",
+      "photoCredit": {
+        "author": "Yoko Nekonomania",
+        "license": "CC BY 2.0",
+        "file": "Flower,_Campanula_medium_\"Canterbury_bells\"_-_Flickr_-_nekonomania_(2).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Flower%2C_Campanula_medium_%22Canterbury_bells%22_-_Flickr_-_nekonomania_%282%29.jpg"
+      },
+      "market": {
+        "item": "캄파눌라",
+        "levels": [
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "sourceId": "at_flower_haa05"
+      }
+    },
+    {
+      "id": "armeria_pink",
+      "flowerId": "armeria",
+      "name": "아르메리아",
+      "nameEn": "Thrift",
+      "scientificName": "Armeria maritima",
+      "color": "pink",
+      "meanings": [
+        {
+          "text": "공감, 위로",
+          "original": "Thrift — Sympathy.",
+          "emotions": [
+            "comfort"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "armeria_pink",
+      "photoCredit": {
+        "author": "Robert Flogaus-Faust",
+        "license": "CC BY 4.0",
+        "file": "Armeria_maritima_subsp_elongata_RF.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Armeria_maritima_subsp_elongata_RF.jpg"
+      },
+      "market": null
+    },
+    {
+      "id": "snowdrop_white",
+      "flowerId": "snowdrop",
+      "name": "스노우드롭",
+      "nameEn": "Snowdrop",
+      "scientificName": "Galanthus nivalis",
+      "color": "white",
+      "meanings": [
+        {
+          "text": "희망, 위안",
+          "emotions": [
+            "comfort",
+            "cheer"
+          ],
+          "tradition": "korean",
+          "sourceIds": [
+            "nihhs"
+          ],
+          "note": "꽃말사전 2월 9일 스노우드롭 항목"
+        },
+        {
+          "text": "희망",
+          "original": "Snowdrop — Hope.",
+          "emotions": [
+            "cheer"
+          ],
+          "tradition": "western_1884",
+          "sourceIds": [
+            "greenaway"
+          ]
+        }
+      ],
+      "cautions": [],
+      "avoidTargets": [],
+      "recommendable": true,
+      "image": "snowdrop_white",
+      "photoCredit": {
+        "author": "Sdjurovic",
+        "license": "CC0",
+        "file": "20220401_152443_Galanthus_nivalis_L.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:20220401_152443_Galanthus_nivalis_L.jpg"
+      },
+      "market": null
+    }
+  ]
+}
